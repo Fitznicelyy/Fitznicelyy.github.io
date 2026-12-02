@@ -3,21 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Third Base: Card Counting</title>
-<link rel="stylesheet" href="/style.css">
+<title>Third Base: Card Counting — Hi-Lo blackjack trainer for iPhone</title>
+<meta name="description" content="Learn the Hi-Lo count, then practice at a realistic six-deck table with a coach that explains every play. Daily drills keep your count sharp. Play money only.">
+<meta property="og:title" content="Third Base: Card Counting">
+<meta property="og:description" content="Hi-Lo blackjack trainer for iPhone. Learn it, practice it, drill it.">
+<meta property="og:image" content="https://fitzgeraldventuresllc.com/thirdbase/img/icon-512.png">
+<link rel="canonical" href="https://fitzgeraldventuresllc.com/thirdbase/">
+<link rel="apple-touch-icon" href="/thirdbase/img/icon-180.png">
+<link rel="icon" href="/thirdbase/img/icon-180.png">
+<link rel="stylesheet" href="/thirdbase/tb.css">
 </head>
 <body>
-<header><div class="wrap"><a href="/thirdbase/">Third Base <span>·</span> Card Counting</a></div></header>
+
+<header class="tb-header">
+  <div class="wrap">
+    <a class="tb-brand" href="/thirdbase/"><img src="/thirdbase/img/icon-180.png" alt="" width="32" height="32">Third Base</a>
+    <nav class="tb-nav" aria-label="Third Base">
+      <a href="#learn">Features</a>
+      <a href="#drills">Drills</a>
+      <a href="/thirdbase/support/">Support</a>
+    </nav>
+  </div>
+</header>
+
 <main class="wrap">
-<h1>Third Base: Card Counting</h1>
-<p class="meta">Hi-Lo blackjack trainer for iPhone</p>
-<p>Learn the Hi-Lo count, then practice at a realistic six-deck table with a coach that explains every play. Daily drills keep your count sharp.</p>
-<p>For learning and entertainment only. No real money is used or won.</p>
-<ul>
-<li><a href="/thirdbase/support/">Support</a></li>
-<li><a href="/thirdbase/privacy/">Privacy Policy</a></li>
-</ul>
+  <div class="hero">
+    <div>
+      <img class="hero-icon" src="/thirdbase/img/icon-512.png" alt="Third Base app icon" width="88" height="88">
+      <h1>Count cards like a <em>pro.</em></h1>
+      <p class="sub">Third Base is a Hi-Lo blackjack trainer for iPhone. Learn the count, practice at a real table, and drill until it's automatic.</p>
+      <div class="badge-row">
+        <span class="soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>Coming soon to the App Store</span>
+        <span class="chip-note">Free to download · iPhone · iOS 17+</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="phone" src="/thirdbase/img/01-table.jpg" alt="Third Base blackjack table with the running count and true count shown" width="330">
+      <div class="float count">True count<b>+2.4</b>Raise your bet</div>
+      <div class="float coach"><b>Coach</b>Stand. With a true count of +2, 16 vs 10 is a stand.</div>
+    </div>
+  </div>
+
+  <div class="hilo" aria-labelledby="hilo-title">
+    <div class="hilo-head">
+      <h2 id="hilo-title">Hi-Lo in one glance</h2>
+      <p>Every card you see moves the count. Third Base teaches you to do it without thinking.</p>
+    </div>
+    <div class="hilo-groups">
+      <div class="hilo-group">
+        <div class="cards"><span class="pc">2</span><span class="pc r">3</span><span class="pc">4</span><span class="pc r">5</span><span class="pc">6</span></div>
+        <div class="val plus">+1<small>Low cards</small></div>
+      </div>
+      <div class="hilo-group">
+        <div class="cards"><span class="pc r">7</span><span class="pc">8</span><span class="pc r">9</span></div>
+        <div class="val zero">0<small>Neutral</small></div>
+      </div>
+      <div class="hilo-group">
+        <div class="cards"><span class="pc">10</span><span class="pc r">J</span><span class="pc">Q</span><span class="pc r">K</span><span class="pc">A</span></div>
+        <div class="val minus">−1<small>High cards</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature" id="learn">
+      <div>
+        <p class="kicker">Learn</p>
+        <h2>From zero to counting in one sitting.</h2>
+        <p>A short lesson covers why counting works, then walks you through a sample deal card by card.</p>
+        <ul class="ticks">
+          <li>Card values, running count and true count</li>
+          <li>Basic strategy charts for your exact table rules</li>
+          <li>The Illustrious 18 and Fab 4, with the count where each kicks in</li>
+        </ul>
+      </div>
+      <div class="shot"><img src="/thirdbase/img/05-count-plays.jpg" alt="Count-based plays lesson in Third Base" loading="lazy"></div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <p class="kicker">Practice</p>
+        <h2>A real table, with a coach at your shoulder.</h2>
+        <p>Pick your seat, including third base, and play hands against a dealer while the coach checks every decision.</p>
+        <ul class="ticks">
+          <li>4, 6 or 8 decks, 1 to 7 players, H17/S17, DAS, surrender, 3:2 or 6:5</li>
+          <li>Stops you on a mistake and explains why, or reviews the hand after</li>
+          <li>Bet coaching that follows the true count</li>
+          <li>Session review with your accuracy and most-missed spots</li>
+        </ul>
+      </div>
+      <div class="shot"><img src="/thirdbase/img/02-coach.jpg" alt="The coach explaining a play at the table" loading="lazy"></div>
+    </div>
+
+    <div class="feature" id="drills">
+      <div>
+        <p class="kicker">Drill</p>
+        <h2>Seven drills. A daily streak. A sharper count.</h2>
+        <p>Short, focused rounds that build speed and accuracy. Two free rounds a day, on any drill you like.</p>
+      </div>
+      <div class="shot"><img src="/thirdbase/img/03-drills.jpg" alt="The Drills menu in Third Base" loading="lazy"></div>
+    </div>
+  </div>
+
+  <div class="drills" aria-label="Drills">
+    <div class="drill"><b>Deck countdown</b><span>Count down a deck against the clock.</span></div>
+    <div class="drill"><b>Pairs cancel</b><span>Net count of a few cards at once.</span></div>
+    <div class="drill"><b>Table flash</b><span>Count a whole table at a glance.</span></div>
+    <div class="drill"><b>True count</b><span>Turn running count into true count.</span></div>
+    <div class="drill"><b>Basic strategy</b><span>Make the book play, fast.</span></div>
+    <div class="drill"><b>Count-based plays</b><span>When the count changes the play.</span></div>
+    <div class="drill"><b>Bet sizing</b><span>Size your bet from the true count.</span></div>
+    <div class="drill"><b>Daily streak</b><span>Finish any drill to keep it going.</span></div>
+  </div>
+
+  <div class="pro">
+    <div>
+      <p class="kicker">Third Base Pro</p>
+      <h2>One purchase. Yours forever.</h2>
+      <p>Unlimited drill rounds, personal bests, count checks at the table, and no ads.</p>
+    </div>
+    <div class="price"><b>$2.99</b><span>One-time in-app purchase</span></div>
+  </div>
+
+  <p class="disclaimer">For learning and entertainment only. No real money is used or won, and chips can be reset for free at any time. Card counting is legal in most places, but casinos can refuse service to suspected counters. Rated 18+.</p>
 </main>
-<footer>© 2026 <a href="/">Fitzgerald Ventures LLC</a></footer>
+
+<footer class="tb-footer">
+  <div class="wrap">
+    <span>© 2026 <a href="/">Fitzgerald Ventures LLC</a></span>
+    <span><a href="/thirdbase/support/">Support</a><a href="/thirdbase/privacy/">Privacy Policy</a></span>
+  </div>
+</footer>
+
 </body>
 </html>
