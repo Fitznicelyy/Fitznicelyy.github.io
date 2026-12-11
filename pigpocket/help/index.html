@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help & How-tos — PigPocket</title>
+<meta name="description" content="How to use PigPocket: connect a bank, make a budget, set up categories, cycle budgets by paycheck, assign transactions, sorting rules, safe to spend and more.">
+<link rel="canonical" href="https://fitzgeraldventuresllc.com/pigpocket/help/">
+<meta name="theme-color" content="#FFF4F9">
+<link rel="apple-touch-icon" href="/pigpocket/img/icon-180.png">
+<link rel="icon" href="/pigpocket/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pigpocket/pp.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="pp-header">
+  <div class="wrap">
+    <a class="pp-brand" href="/pigpocket/"><img src="/pigpocket/img/icon-180.png" alt="" width="34" height="34"><b>Pig<span>Pocket</span></b></a>
+    <nav class="pp-nav" aria-label="PigPocket">
+      <a class="hide-sm" href="/pigpocket/">Home</a>
+      <a href="/pigpocket/help/" aria-current="page">Help</a>
+      <a href="/pigpocket/support/">Support</a>
+      <a class="hide-sm" href="/pigpocket/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow"><i></i>Help center</span>
+      <h1>How to use PigPocket</h1>
+      <p>Short guides for everything in the app, from your first budget to sorting rules. Look for the buttons in <span class="ui">this style</span>; that's the text you'll see on screen.</p>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search the guides, e.g. rollover, rent, transfer" aria-label="Search the guides" autocomplete="off">
+      </label>
+    </div>
+  </div>
+
+  <div class="wrap help">
+    <nav class="toc" aria-label="Guides">
+      <h4>Getting started</h4>
+      <a href="#connect">Connect your bank</a>
+      <a href="#setup">Setup: paycheck and categories</a>
+      <a href="#budget-tab">Reading the Budget tab</a>
+      <h4>Budgets</h4>
+      <a href="#make-budget">Make a budget</a>
+      <a href="#categories">Categories</a>
+      <a href="#rollover">Roll over leftovers</a>
+      <a href="#cycling">Cycle budgets</a>
+      <a href="#extra">Three-paycheck months</a>
+      <h4>Transactions</h4>
+      <a href="#assigning">Assign a transaction</a>
+      <a href="#rules">Sorting rules</a>
+      <a href="#not-spending">Paychecks and transfers</a>
+      <a href="#pending">Pending transactions</a>
+      <h4>Paydays</h4>
+      <a href="#paychecks">Paychecks and pay schedule</a>
+      <a href="#period-start">Move a pay period's start</a>
+      <a href="#safe-to-spend">Bills and safe to spend</a>
+      <h4>Extras</h4>
+      <a href="#reminders">Reminders</a>
+      <a href="#widget">Widget</a>
+      <h4>Account</h4>
+      <a href="#banks">Manage banks</a>
+      <a href="#account">Log out or delete your account</a>
+    </nav>
+
+    <div class="guides">
+      <div class="mobile-toc">
+        <select id="jump" aria-label="Jump to a guide">
+          <option value="">Jump to a guide…</option>
+        </select>
+      </div>
+
+      <h2 class="group-title">Getting started</h2>
+
+      <article class="guide" id="connect">
+        <h2>Connect your bank</h2>
+        <p class="sum">PigPocket reads your transactions through Plaid, the service many finance apps use to connect to banks.</p>
+        <div class="with-shot">
+          <div>
+            <ol class="steps-list">
+              <li><span>Create your PigPocket account with your email and a password.</span></li>
+              <li><span>Tap <span class="ui">Connect your bank</span>. Plaid opens.</span></li>
+              <li><span>Find your bank and sign in with your usual bank username and password. That goes to your bank through Plaid; PigPocket never sees it.</span></li>
+              <li><span>Choose the accounts to share (checking, savings, credit cards) and tap <span class="ui">Continue</span>.</span></li>
+            </ol>
+            <p>Your accounts and balances appear under <span class="ui">Settings → Banks</span>. To add another bank later, tap <span class="ui">Add a bank</span> there.</p>
+            <div class="note">A newly connected bank can take a few minutes to send older history. If setup can't find your paycheck yet, tap <span class="ui">Do this later</span> and come back with <span class="ui">Settings → Run setup again</span>.</div>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/01-connect.jpg" alt="Connect your bank screen" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <article class="guide" id="setup">
+        <h2>Setup: your paycheck and categories</h2>
+        <p class="sum">Three quick steps right after you connect. PigPocket fills in what it can from your history.</p>
+        <div class="with-shot">
+          <div>
+            <h3>1. Your paycheck</h3>
+            <p>PigPocket picks the deposit that looks most like your paycheck and shows how often it comes and your next payday. Tap a different deposit if it guessed wrong, or tap <span class="ui">I don't get a regular paycheck</span>.</p>
+            <h3>2. How do you budget?</h3>
+            <p><b>By month</b> gives you one budget for the whole month. <b>By paycheck</b> makes a budget for each paycheck in the month (for example <span class="ui">1st paycheck</span> and <span class="ui">2nd paycheck</span>), and PigPocket switches between them for you. See <a href="#cycling">Cycle budgets</a>.</p>
+            <h3>3. Your categories</h3>
+            <p>Bills and everyday spending are suggested from your last three full months, with amounts. Untick anything you don't want, rename it (for example "Greystar" to "Rent"), or change an amount. Bills go in the paycheck that comes before they're due. Tap <span class="ui">Create budgets</span> when you're done.</p>
+            <div class="tip"><b>Tip:</b> nothing here is final. You can change any budget later, or start over with <span class="ui">Settings → Run setup again</span>.</div>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/03-setup-style.jpg" alt="How do you budget: by month or by paycheck" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <article class="guide" id="budget-tab">
+        <h2>Reading the Budget tab</h2>
+        <p class="sum">Everything about the pay period you're in, on one screen.</p>
+        <div class="with-shot">
+          <div>
+            <ul>
+              <li><b>Budget name</b> (top left): the budget this period uses. Tap it to switch budgets or open <span class="ui">Budgets</span>.</li>
+              <li><b>Dates</b>: the pay period (or month) you're looking at. Use ‹ › to step back and forward, or tap the dates to pick <span class="ui">Pay periods</span>, <span class="ui">Months</span> or a <span class="ui">Custom range…</span>. <span class="ui">Today</span> jumps back to now.</li>
+              <li><b>Left to spend</b>: your budget minus what you've spent this period, with the days left. It turns red and says <b>Over by</b> when you've spent more than the budget.</li>
+              <li><b>The ring</b>: spending by category. Below it, each category shows what's left or how much it's over.</li>
+              <li><b>Not in a category</b>: spending you haven't sorted yet. Tap it to sort.</li>
+              <li>The <b>pencil</b> (top right) edits the budget.</li>
+            </ul>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/10-budget-donut.jpg" alt="The Budget tab showing $323 left to spend of $1,060" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <h2 class="group-title">Budgets</h2>
+
+      <article class="guide" id="make-budget">
+        <h2>Make a budget</h2>
+        <p class="sum">A budget is a total plus the categories it pays for. You can have as many as you like.</p>
+        <ol class="steps-list">
+          <li><span>On the Budget tab, tap the budget name, then the <span class="ui">+</span> at the top right (or go to <span class="ui">Settings → Budgets</span>).</span></li>
+          <li><span>Name it, for example "Paycheck budget" or "Holiday month".</span></li>
+          <li><span>Under <span class="ui">Start with</span>, choose <span class="ui">All my categories</span> to copy every category you have, or <span class="ui">Empty</span> to add them yourself. Tap <span class="ui">Create</span>.</span></li>
+          <li><span>In <span class="ui">Edit budget</span>, set the <span class="ui">Total</span>, then an amount for each category. Use <span class="ui">Add from your categories</span> or <span class="ui">New category</span> to add more.</span></li>
+        </ol>
+        <h3>Change or delete a budget</h3>
+        <p>Tap the pencil on the Budget tab, or <span class="ui">Edit budget</span> on its card in <span class="ui">Budgets</span>. The ⊖ next to a category removes it from this budget only; the category and its transactions stay. <span class="ui">Delete this budget</span> removes the budget and its amounts, but never your categories or transactions.</p>
+        <h3>Use a different budget for now</h3>
+        <p>Tap the budget's card in <span class="ui">Budgets</span> to use it this period. If you're cycling budgets, the Budget tab offers a button to go back to the period's scheduled budget.</p>
+      </article>
+
+      <article class="guide" id="categories">
+        <h2>Categories</h2>
+        <p class="sum">Categories are shared by all your budgets. Each budget decides how much goes to each one.</p>
+        <div class="with-shot">
+          <div>
+            <h3>Add or edit a category</h3>
+            <ol class="steps-list">
+              <li><span>Go to <span class="ui">Settings → Categories</span>, or tap <span class="ui">New category</span> while editing a budget.</span></li>
+              <li><span>Give it a name.</span></li>
+              <li><span>Set an amount in <span class="ui">$</span>, or switch to <span class="ui">%</span> to make it a share of the budget's total.</span></li>
+              <li><span>Pick a <span class="ui">Color</span> and <span class="ui">Shade</span> so it's easy to spot in the ring.</span></li>
+              <li><span>Turn on <span class="ui">Roll over leftover</span> if you want unspent money to carry over (see below).</span></li>
+            </ol>
+            <h3>Remove vs. delete</h3>
+            <table>
+              <tr><th>Action</th><th>What happens</th></tr>
+              <tr><td><span class="ui">Remove from this budget</span></td><td>The category leaves this budget. It stays in your other budgets and its transactions keep their category.</td></tr>
+              <tr><td><span class="ui">Delete category</span></td><td>The category is removed from your list. Budgets keep their amount for it, but new transactions won't be sorted into it.</td></tr>
+            </table>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/15-edit-budget.jpg" alt="Edit budget with category amounts" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <article class="guide" id="rollover">
+        <h2>Roll over leftovers</h2>
+        <p class="sum">For categories you save up in, like gifts, car repairs or clothes.</p>
+        <p>With <span class="ui">Roll over leftover</span> on, whatever you don't spend in a category this period is added to it next period. If you overspend, the extra comes out of next period's amount instead. You can also tap the curved arrow next to a category in <span class="ui">Edit budget</span>: pink means rollover is on, gray means off.</p>
+        <div class="tip"><b>Example:</b> Gifts has $50 a paycheck. You spend $20, so next paycheck Gifts has $80. Spend $100 the paycheck after that and the one after starts at $30.</div>
+      </article>
+
+      <article class="guide" id="cycling">
+        <h2>Cycle budgets</h2>
+        <p class="sum">Use a different budget for each paycheck (or each month) automatically. Great when rent comes out of one check and everything else out of the other.</p>
+        <div class="with-shot">
+          <div>
+            <ol class="steps-list">
+              <li><span>Make the budgets you want to rotate, for example "1st paycheck" with the utilities and "2nd paycheck" with rent. Setup does this for you if you chose <b>By paycheck</b>.</span></li>
+              <li><span>Open <span class="ui">Budgets</span> (tap the budget name on the Budget tab).</span></li>
+              <li><span>Under <span class="ui">Cycle</span>, choose <span class="ui">Pay periods</span> or <span class="ui">Months</span>.</span></li>
+              <li><span>Turn on <span class="ui">Cycle each paycheck</span> (or <span class="ui">Cycle each month</span>).</span></li>
+              <li><span>Tap budgets under <span class="ui">Available</span> to add them to the cycle. Drag them under <span class="ui">In cycle</span> to set the order; ⊖ takes one out.</span></li>
+            </ol>
+            <h3>Restart each month</h3>
+            <p>With two or more budgets cycling by paycheck you'll see <span class="ui">Restart each month</span>.</p>
+            <ul>
+              <li><b>On:</b> the 1st paycheck of each month uses budget 1, the 2nd uses budget 2, and so on. Best when your bills are tied to the calendar, like rent on the 1st.</li>
+              <li><b>Off:</b> budgets simply take turns in order, paycheck after paycheck.</li>
+            </ul>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/14-budgets-cycle.jpg" alt="Budgets screen with two budgets in the cycle" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <article class="guide" id="extra">
+        <h2>Three-paycheck months</h2>
+        <p class="sum">If you're paid every two weeks, two months a year have a third paycheck.</p>
+        <p>With <span class="ui">Restart each month</span> on, the third paycheck is an <b>extra paycheck</b>. Choose its budget with <span class="ui">Extra paycheck</span> under the cycle settings: <span class="ui">Same as last</span> reuses the month's last budget, or pick any budget, such as one for savings or paying down debt. When an extra paycheck is coming, the bills card says so, since that month's bills are already covered.</p>
+      </article>
+
+      <h2 class="group-title">Transactions</h2>
+
+      <article class="guide" id="assigning">
+        <h2>Assign a transaction to a category</h2>
+        <p class="sum">Most transactions are sorted for you. When one isn't, or is wrong, it takes one tap.</p>
+        <div class="with-shot">
+          <div>
+            <ol class="steps-list">
+              <li><span>In <span class="ui">Transactions</span>, tap a transaction. Use the <span class="ui">Needs category</span> filter to see only unsorted ones.</span></li>
+              <li><span>Pick a category. If you've sorted this merchant before, PigPocket shows <span class="ui">Suggested from past…</span>; tap <span class="ui">Use</span>.</span></li>
+              <li><span>Turn on <span class="ui">Always use for…</span> to make it a rule, so future purchases there are sorted automatically.</span></li>
+            </ol>
+            <p>Only this budget's categories are shown at first; <span class="ui">Show all categories</span> lists the rest. Tap the selected category again, or <span class="ui">Remove category</span>, to clear it.</p>
+            <p>A transaction marked <span class="ui">auto</span> was sorted by a rule or your bank's label. The <span class="ui">Auto</span> badge in the sheet explains why.</p>
+            <div class="tip"><b>Tip:</b> when PigPocket guesses, you'll see a chip like "Groceries?" right in the list. Tap it to accept, or ✕ to dismiss.</div>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/13-categorize.jpg" alt="Categorize sheet" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <article class="guide" id="rules">
+        <h2>Sorting rules</h2>
+        <p class="sum">Rules decide where new transactions go before you see them. Find them in <span class="ui">Settings → Sorting rules</span> or the <span class="ui">⋯</span> menu in Transactions.</p>
+        <ul>
+          <li><b>By merchant:</b> rules you've made with <span class="ui">Always use for…</span>. These win over everything else. Swipe a rule to delete it; PigPocket then stops suggesting that category for the merchant.</li>
+          <li><b>By bank category:</b> your bank labels each purchase (groceries, transportation and so on). Pick one of your categories for each label, or <span class="ui">Don't sort</span>.</li>
+          <li><b>Never suggest:</b> merchants you told PigPocket not to suggest for. Tap <span class="ui">Allow again</span> to undo.</li>
+        </ul>
+        <p>You can always change any single transaction by hand; rules only fill in the blanks.</p>
+      </article>
+
+      <article class="guide" id="not-spending">
+        <h2>Paychecks, transfers and "not spending"</h2>
+        <p class="sum">Money moving between your own accounts shouldn't count against your budget.</p>
+        <p>Credit card payments and transfers between your accounts are recognized and shown as <span class="ui">Transfer · not counted</span>. If one slips through, open it and under <span class="ui">Not spending?</span> choose:</p>
+        <ul>
+          <li><span class="ui">Paycheck</span>: marks a deposit as pay. A paycheck starts a new pay period.</li>
+          <li><span class="ui">Transfer</span>: leaves it out of your spending.</li>
+        </ul>
+        <p>You can also long-press a transaction and choose <span class="ui">Not spending</span>, <span class="ui">Count as spending</span> or <span class="ui">Not a paycheck</span>.</p>
+      </article>
+
+      <article class="guide" id="pending">
+        <h2>Pending transactions</h2>
+        <p class="sum">Card charges show up as pending before your bank posts them.</p>
+        <p>Pending transactions are marked <span class="ui">Pending</span> in the list and count toward your budget right away. Go ahead and categorize them: your choice stays when the transaction posts, even if the amount changes a little (a restaurant tip, for example). Use the <span class="ui">Pending</span> filter to see them all.</p>
+      </article>
+
+      <h2 class="group-title">Paydays</h2>
+
+      <article class="guide" id="paychecks">
+        <h2>Paychecks and your pay schedule</h2>
+        <p class="sum">Paychecks are what make pay periods work. Each one starts a new period.</p>
+        <ul>
+          <li><b>Mark a paycheck:</b> deposits that look like pay show <span class="ui">Looks like your paycheck</span> in Transactions. Tap <span class="ui">Mark as paycheck</span>, or <span class="ui">Not pay</span> to dismiss it.</li>
+          <li><b>Pay schedule:</b> after two paychecks PigPocket works out how often you're paid and your next payday. See it in <span class="ui">Settings → Pay schedule</span>, or set <span class="ui">How often</span> and your last payday yourself.</li>
+          <li><b>Mark paychecks automatically:</b> with this on, income that arrives on your usual payday is marked as a paycheck for you. Off, PigPocket asks first.</li>
+        </ul>
+        <div class="note">On payday, the current pay period runs until your paycheck arrives, so spending that morning still counts toward the period you're finishing.</div>
+      </article>
+
+      <article class="guide" id="period-start">
+        <h2>Move a pay period's start</h2>
+        <p class="sum">Paid on a Friday but want the new budget to start Thursday? Move the line.</p>
+        <p>In Transactions, a pink bar shows where the pay period starts. Rows above it are in the period; rows below are dimmed. Use the arrows on the bar to move the start a day at a time, or long-press a day's header and choose <span class="ui">Start pay period here</span>. <span class="ui">Start on payday</span> puts it back.</p>
+      </article>
+
+      <article class="guide" id="safe-to-spend">
+        <h2>Bills and safe to spend</h2>
+        <p class="sum">What's coming out before your next payday, and what's left after.</p>
+        <div class="with-shot">
+          <div>
+            <p>At the top of Transactions, <span class="ui">Coming up before payday</span> lists the bills due before your next paycheck and their total. Open it to see:</p>
+            <ul>
+              <li>each bill's expected date and amount (≈ means it varies a little);</li>
+              <li><span class="ui">In checking</span>: your checking balance now (savings isn't included);</li>
+              <li><b>after bills</b>: what's left once those bills clear. That's your safe-to-spend number.</li>
+            </ul>
+            <p>Bills are spotted from payments that repeat weekly, every two weeks or monthly with about the same amount, so they appear after PigPocket has seen them a couple of times. Credit card payments aren't included. In <span class="ui">See all bills</span>, use <span class="ui">Not a bill</span> to hide something, or <span class="ui">Count as bill</span> to bring it back.</p>
+          </div>
+          <div class="phone sm"><img src="/pigpocket/img/12-bills.jpg" alt="Coming up before payday expanded" loading="lazy" width="600" height="1304"></div>
+        </div>
+      </article>
+
+      <h2 class="group-title">Extras</h2>
+
+      <article class="guide" id="reminders">
+        <h2>Reminders</h2>
+        <p class="sum">Optional notifications, each one on or off in <span class="ui">Settings → Reminders</span>.</p>
+        <table>
+          <tr><th>Reminder</th><th>When</th></tr>
+          <tr><td>Payday</td><td>When a new pay period starts</td></tr>
+          <tr><td>Bills coming up</td><td>The evening before a bill is due</td></tr>
+          <tr><td>Category limits</td><td>When a category is 90% used or over</td></tr>
+        </table>
+        <p>If nothing arrives, check that notifications for PigPocket are allowed in the iPhone Settings app.</p>
+      </article>
+
+      <article class="guide" id="widget">
+        <h2>The Left to spend widget</h2>
+        <p class="sum">Your pay period at a glance, without opening the app.</p>
+        <ol class="steps-list">
+          <li><span>Touch and hold an empty spot on your Home Screen, then tap <span class="ui">Edit</span> → <span class="ui">Add Widget</span>.</span></li>
+          <li><span>Search for PigPocket and choose <b>Left to spend</b>.</span></li>
+          <li><span>Pick a size: small shows what's left; medium adds the categories closest to their limit. There's also a Lock Screen version.</span></li>
+        </ol>
+      </article>
+
+      <h2 class="group-title">Account</h2>
+
+      <article class="guide" id="banks">
+        <h2>Manage your banks</h2>
+        <p class="sum">Everything lives under <span class="ui">Settings → Banks</span>.</p>
+        <ul>
+          <li><b>Add a bank:</b> tap <span class="ui">Add a bank</span>.</li>
+          <li><b>Needs you to sign in again:</b> banks sometimes ask you to sign in again, for example after a password change. Tap <span class="ui">Fix</span> or <span class="ui">Sign in again</span>.</li>
+          <li><b>Disconnect:</b> PigPocket loses access to that bank immediately. Your budgets and categories are kept.</li>
+        </ul>
+      </article>
+
+      <article class="guide" id="account">
+        <h2>Log out or delete your account</h2>
+        <p class="sum">At the bottom of Settings, under <span class="ui">Account</span>.</p>
+        <ul>
+          <li><span class="ui">Log Out</span> signs you out and clears the transactions saved on this iPhone. Sign back in and they're fetched again.</li>
+          <li><span class="ui">Delete Account</span> disconnects every bank, erases your budgets, categories and settings, and deletes your login. This can't be undone.</li>
+        </ul>
+        <p>More detail is in the <a href="/pigpocket/privacy/">privacy policy</a>.</p>
+      </article>
+
+      <div class="empty" id="empty">No guides match that search. Try another word, or <a href="/pigpocket/support/">ask us</a>.</div>
+    </div>
+  </div>
+</main>
+
+<footer class="pp-footer">
+  <div class="wrap">
+    <span>© 2026 <a href="/">Fitzgerald Ventures LLC</a></span>
+    <nav aria-label="Footer">
+      <a href="/pigpocket/">PigPocket</a>
+      <a href="/pigpocket/support/">Support</a>
+      <a href="/pigpocket/privacy/">Privacy</a>
+      <a href="/">Fitzgerald Ventures</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const header = document.querySelector('.pp-header');
+  addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 8), { passive: true });
+
+  const guides = [...document.querySelectorAll('.guide')];
+  const links = [...document.querySelectorAll('.toc a')];
+  const groups = [...document.querySelectorAll('.group-title')];
+
+  // Mobile jump menu, built from the guide titles.
+  const jump = document.getElementById('jump');
+  guides.forEach(g => jump.add(new Option(g.querySelector('h2').textContent, g.id)));
+  jump.addEventListener('change', () => { if (jump.value) location.hash = jump.value; });
+
+  // Highlight the guide in view.
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  guides.forEach(g => io.observe(g));
+
+  // Search: hide guides that don't match every word.
+  const q = document.getElementById('q');
+  const empty = document.getElementById('empty');
+  q.addEventListener('input', () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    guides.forEach(g => {
+      const text = g.textContent.toLowerCase();
+      const hit = words.every(w => text.includes(w));
+      g.hidden = !hit;
+      links.find(a => a.getAttribute('href') === '#' + g.id).hidden = !hit;
+      if (hit) shown++;
+    });
+    groups.forEach(t => {
+      let el = t.nextElementSibling, any = false;
+      while (el && !el.classList.contains('group-title') && el.classList.contains('guide')) { if (!el.hidden) any = true; el = el.nextElementSibling; }
+      t.hidden = !any;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  });
+})();
+</script>
+</body>
+</html>

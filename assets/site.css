@@ -85,6 +85,7 @@ img { max-width: 100%; display: block; }
 .sc-tile b, .sc-stat b { display: block; color: var(--ink); font-size: 15px; }
 .sc-tb { left: 0; top: 22%; }
 .sc-rh { left: 6%; bottom: 14%; }
+.sc-pp { left: 12%; top: 47%; }
 .sc-stat { right: 0; bottom: 2%; display: block; padding: 14px 18px; }
 .eyebrow { font-size: 13px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 18px; }
 .hero h1 {
@@ -109,7 +110,7 @@ section { padding: 72px 0; border-top: 1px solid var(--line); }
 .section-head p { color: var(--muted); margin: 0; max-width: 40ch; }
 
 /* Work cards */
-.work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.work { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
 .work-card {
   display: flex; flex-direction: column; gap: 18px;
   padding: 28px; border-radius: var(--radius);
@@ -123,7 +124,8 @@ section { padding: 72px 0; border-top: 1px solid var(--line); }
 .work-card h3 { margin: 0; font-size: 21px; letter-spacing: -.015em; }
 .work-kind { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
 .work-card p.desc { margin: 0; color: var(--muted); }
-.work-foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 14px; }
+.work-foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; }
+.work-foot .arrow { white-space: nowrap; }
 .pill {
   display: inline-block; padding: 4px 10px; border-radius: 999px;
   font-size: 12.5px; font-weight: 600;

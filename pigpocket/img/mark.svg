@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>PigPocket</title>
+  <path d="M144,140 Q144,112 172,112 L852,112 Q880,112 880,140 L880,550 A368,368 0 0 1 144,550 Z" fill="#B4246A"/>
+  <circle cx="512" cy="480" r="308" fill="#FF7EC0"/>
+  <rect x="367" y="300" width="70" height="360" rx="14" fill="#5E0E36"/>
+  <rect x="587" y="300" width="70" height="360" rx="14" fill="#5E0E36"/>
+</svg>

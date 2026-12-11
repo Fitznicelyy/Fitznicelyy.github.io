@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — PigPocket</title>
+<meta name="description" content="Get help with PigPocket: common questions about banks, budgets, paychecks and your account, plus how to contact us.">
+<link rel="canonical" href="https://fitzgeraldventuresllc.com/pigpocket/support/">
+<meta name="theme-color" content="#FFF4F9">
+<link rel="apple-touch-icon" href="/pigpocket/img/icon-180.png">
+<link rel="icon" href="/pigpocket/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pigpocket/pp.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="pp-header">
+  <div class="wrap">
+    <a class="pp-brand" href="/pigpocket/"><img src="/pigpocket/img/icon-180.png" alt="" width="34" height="34"><b>Pig<span>Pocket</span></b></a>
+    <nav class="pp-nav" aria-label="PigPocket">
+      <a class="hide-sm" href="/pigpocket/">Home</a>
+      <a href="/pigpocket/help/">Help</a>
+      <a href="/pigpocket/support/" aria-current="page">Support</a>
+      <a class="hide-sm" href="/pigpocket/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="page-hero">
+    <span class="eyebrow"><i></i>Support</span>
+    <h1>How can we help?</h1>
+    <p>Start with the guides, check the common questions below, or write to us. A real person reads every email.</p>
+  </div>
+
+  <div class="support-grid">
+    <a class="tile" href="/pigpocket/help/#setup"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></div><h3>Getting started</h3><p>Connect a bank, find your paycheck and build your first budget.</p></a>
+    <a class="tile" href="/pigpocket/help/#cycling"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Budgets and cycling</h3><p>Categories, rollover, and a budget for each paycheck.</p></a>
+    <a class="tile" href="/pigpocket/help/#assigning"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>Transactions</h3><p>Assigning categories, sorting rules, transfers and pending charges.</p></a>
+  </div>
+
+  <div class="doc" style="max-width:none">
+    <h2 style="font-size:28px;letter-spacing:-.02em">Common questions</h2>
+
+    <details class="faq"><summary>Is my bank login safe?</summary><p>You sign in to your bank through Plaid, the service many finance apps use. Your bank username and password go to your bank, never to PigPocket. PigPocket can only read your accounts; it can't move money. See the <a href="/pigpocket/privacy/">privacy policy</a> for details.</p></details>
+
+    <details class="faq"><summary>My bank isn't listed or won't connect.</summary><p>Search by the bank's full name, or try the name of its online banking site. Some small banks and credit unions aren't available through Plaid yet. If a bank used to work and now says "Needs you to sign in again", go to Settings → Banks and tap Fix.</p></details>
+
+    <details class="faq"><summary>Setup says "No deposits yet" but I get paid.</summary><p>A bank you just connected can take a few minutes to send its older history. Tap Do this later, wait a few minutes, then open Settings → Run setup again. You can also mark a deposit yourself: open it in Transactions and choose Paycheck under "Not spending?".</p></details>
+
+    <details class="faq"><summary>Why is a transaction missing or late?</summary><p>PigPocket shows what your bank reports. New card purchases usually appear as Pending within a day and post a few days later. Pull down on the Transactions list to refresh.</p></details>
+
+    <details class="faq"><summary>A credit card payment is counting as spending.</summary><p>Payments to your own card and transfers between your accounts are normally left out automatically. If one isn't, open it and tap Transfer under "Not spending?", or long-press it and choose Not spending.</p></details>
+
+    <details class="faq"><summary>My pay period starts on the wrong day.</summary><p>Pay periods start on the day a paycheck arrives. To start a day earlier or later, use the arrows on the pink "Pay period starts" bar in Transactions, or long-press a day and choose Start pay period here. Check Settings → Pay schedule if PigPocket has the wrong schedule.</p></details>
+
+    <details class="faq"><summary>How do I use a different budget for each paycheck?</summary><p>Open Budgets from the Budget tab, choose Pay periods, turn on Cycle each paycheck and add your budgets to the cycle. The <a href="/pigpocket/help/#cycling">cycling guide</a> walks through it, including Restart each month and three-paycheck months.</p></details>
+
+    <details class="faq"><summary>Can I share a budget with my partner?</summary><p>Not yet. Each account has its own budgets. Shared budgets are on our list.</p></details>
+
+    <details class="faq"><summary>How do I delete my account?</summary><p>In the app, go to Settings → Delete Account. This disconnects every bank, erases your budgets, categories and settings, and deletes your login. It can't be undone. If you can't get into the app, email us from your account's address and we'll delete it for you.</p></details>
+  </div>
+
+  <div class="contact">
+    <div>
+      <h2>Still stuck?</h2>
+      <p>Tell us what you tried and, if you can, attach a screenshot. Please don't send bank passwords or account numbers.</p>
+    </div>
+    <a class="btn" href="mailto:ryan@fitzgeraldventuresllc.com?subject=PigPocket%20support">Email support</a>
+  </div>
+  <div style="height:72px"></div>
+</main>
+
+<footer class="pp-footer">
+  <div class="wrap">
+    <span>© 2026 <a href="/">Fitzgerald Ventures LLC</a></span>
+    <nav aria-label="Footer">
+      <a href="/pigpocket/">PigPocket</a>
+      <a href="/pigpocket/help/">Help</a>
+      <a href="/pigpocket/privacy/">Privacy</a>
+      <a href="/">Fitzgerald Ventures</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  const h = document.querySelector('.pp-header');
+  addEventListener('scroll', () => h.classList.toggle('scrolled', scrollY > 8), { passive: true });
+</script>
+</body>
+</html>

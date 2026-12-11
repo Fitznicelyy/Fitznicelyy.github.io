@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PigPocket</title>
+<meta name="description" content="How PigPocket handles your account, bank connection and budget data.">
+<link rel="canonical" href="https://fitzgeraldventuresllc.com/pigpocket/privacy/">
+<meta name="theme-color" content="#FFF4F9">
+<link rel="apple-touch-icon" href="/pigpocket/img/icon-180.png">
+<link rel="icon" href="/pigpocket/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pigpocket/pp.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="pp-header">
+  <div class="wrap">
+    <a class="pp-brand" href="/pigpocket/"><img src="/pigpocket/img/icon-180.png" alt="" width="34" height="34"><b>Pig<span>Pocket</span></b></a>
+    <nav class="pp-nav" aria-label="PigPocket">
+      <a class="hide-sm" href="/pigpocket/">Home</a>
+      <a href="/pigpocket/help/">Help</a>
+      <a href="/pigpocket/support/">Support</a>
+      <a class="hide-sm" href="/pigpocket/privacy/" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="page-hero">
+    <span class="eyebrow"><i></i>Privacy</span>
+    <h1>Privacy Policy</h1>
+    <p>PigPocket is a budgeting app made by Fitzgerald Ventures LLC. This policy explains what information the app handles, where it's kept and the choices you have.</p>
+  </div>
+
+  <div class="doc">
+    <p class="meta">Last updated: December 11, 2026</p>
+
+    <div class="card">
+      <b>The short version.</b> Your transactions are fetched from your bank when you use the app and are not stored on our servers. We store the budget you build (budgets, categories, rules and your choices) so it's there on any iPhone you sign in on. We don't sell your data, show ads or use tracking or analytics tools.
+    </div>
+
+    <h2>Your account</h2>
+    <p>You sign in with an email address and password, or with Google. Sign-in is handled by Firebase Authentication, a Google service. We use your email only to run your account and to reply if you contact us.</p>
+
+    <h2>Connecting your bank (Plaid)</h2>
+    <p>PigPocket connects to your bank through Plaid Inc. You sign in to your bank inside Plaid's screens; your bank username and password go to Plaid and your bank, never to PigPocket. Plaid then lets PigPocket read the accounts you chose: account names, the last four digits of account numbers, balances and transactions. Plaid's handling of your information is described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy Policy</a>.</p>
+    <p>Plaid gives our server a key (an "access token") for your bank connection. It's stored encrypted on our server, in a place the app itself can't read, and is used only to fetch your accounts and transactions for you.</p>
+
+    <h2>Transactions and balances</h2>
+    <ul>
+      <li>When you open the app, PigPocket asks Plaid for your recent transactions and balances. They pass through our server to your iPhone and are <b>not saved on our servers</b>.</li>
+      <li>So the app opens quickly, a copy of recent transactions is saved on your iPhone, protected by iOS data protection. It's deleted when you log out, disconnect a bank or delete your account.</li>
+      <li>Bills, paychecks and safe-to-spend are worked out on your iPhone.</li>
+    </ul>
+
+    <h2>What we store</h2>
+    <p>To keep your budget in sync, the following is stored in Google Cloud Firestore, linked to your account:</p>
+    <ul>
+      <li>your budgets, categories, amounts, colors and rollover settings;</li>
+      <li>your sorting rules and settings, including your pay schedule and reminder choices;</li>
+      <li>for each transaction you categorize: its ID, date and the category you chose. For pending transactions we also keep the amount and account until the transaction posts, so your choice can follow it. For paychecks we keep the date and amount, to build your pay periods;</li>
+      <li>the name of each bank you've connected and whether the connection is working.</li>
+    </ul>
+
+    <h2>Notifications and the widget</h2>
+    <p>Reminders are scheduled on your iPhone and are optional. The Home Screen widget reads a short summary (what's left to spend and your top categories) that the app saves on your iPhone.</p>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't sell or rent your information.</li>
+      <li>We don't show ads, and we don't use advertising, analytics or tracking tools.</li>
+      <li>We don't move money. PigPocket can only read your accounts.</li>
+    </ul>
+
+    <h2>Service providers</h2>
+    <p>We use Plaid (bank connections), Google Firebase (sign-in and storage of the data listed above) and a cloud host that runs our server. They process data only to provide these services to us.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><b>Disconnect a bank</b> in Settings → Banks. PigPocket loses access to it immediately; your budgets and categories are kept.</li>
+      <li><b>Delete your account</b> in Settings → Delete Account. This disconnects every bank, erases your budgets, categories and settings, and deletes your login. It can't be undone.</li>
+      <li>You can also email us to ask what we hold about you or to have it deleted.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>PigPocket isn't directed at children under 13, and we don't knowingly collect their information.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted here with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:ryan@fitzgeraldventuresllc.com?subject=PigPocket%20privacy">ryan@fitzgeraldventuresllc.com</a><br>Fitzgerald Ventures LLC, South Carolina, USA</p>
+  </div>
+</main>
+
+<footer class="pp-footer">
+  <div class="wrap">
+    <span>© 2026 <a href="/">Fitzgerald Ventures LLC</a></span>
+    <nav aria-label="Footer">
+      <a href="/pigpocket/">PigPocket</a>
+      <a href="/pigpocket/help/">Help</a>
+      <a href="/pigpocket/support/">Support</a>
+      <a href="/">Fitzgerald Ventures</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  const h = document.querySelector('.pp-header');
+  addEventListener('scroll', () => h.classList.toggle('scrolled', scrollY > 8), { passive: true });
+</script>
+</body>
+</html>
